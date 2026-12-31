@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Responsive Web Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrapper">
+            <h1>Responsive Web Design</h1>
+            <p>Cognifyz Technologies Internship &mdash; Level 2, Task 3</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="wrapper nav-links">
+            <a href="#overview">Overview</a>
+            <a href="#breakpoints">Breakpoints</a>
+            <a href="#features">Features</a>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <section id="overview" class="intro-box">
+            <h2>Adaptive Layout Across Devices</h2>
+            <p>
+                This page uses a separate external stylesheet (<code>styles.css</code>) with CSS Grid,
+                Flexbox, and media queries so the layout, navigation, and typography adapt smoothly
+                across desktop, tablet, and mobile screens.
+            </p>
+        </section>
+
+        <section id="breakpoints" class="card-grid">
+            <article class="card">
+                <span class="tag">Desktop (&gt; 768px)</span>
+                <h3>Three-Column Grid</h3>
+                <p>
+                    On desktop screens, cards are arranged in three balanced columns with horizontal
+                    navigation links and comfortable reading width.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="tag">Tablet (&le; 768px)</span>
+                <h3>Two-Column Grid</h3>
+                <p>
+                    At tablet width, the media query switches the grid to two columns and scales down
+                    header padding and heading sizes for clean spacing.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="tag">Mobile (&le; 480px)</span>
+                <h3>Single-Column Stack</h3>
+                <p>
+                    On mobile phones, the navigation links stack vertically for easy tapping and the
+                    cards collapse into a single readable column.
+                </p>
+            </article>
+        </section>
+
+        <section id="features" class="feature-panel">
+            <h2>Key Responsive Techniques Used</h2>
+            <ul>
+                <li>Viewport meta tag for proper mobile scaling</li>
+                <li>Fluid container width with <code>max-width</code> and side padding</li>
+                <li>CSS Grid columns adjusted via <code>@media (max-width: 768px)</code> and <code>@media (max-width: 480px)</code></li>
+                <li>Readable line height (1.6) and touch-friendly navigation links</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Cognifyz Technologies Front-End Development Internship | Task 3</p>
+    </footer>
+</body>
+</html>
