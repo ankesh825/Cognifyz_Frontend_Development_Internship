@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 - Public API Integration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Public API Integration</h1>
+        <p>Cognifyz Technologies Internship &mdash; Level 3, Task 5</p>
+    </header>
+
+    <main class="container">
+        <section class="controls-bar">
+            <button id="loadUsersBtn" type="button" class="btn btn-primary">Load Users</button>
+            <button id="loadPostsBtn" type="button" class="btn btn-secondary">Load Posts</button>
+        </section>
+
+        <div id="statusBox" class="status-box" role="status" aria-live="polite" hidden></div>
+
+        <section id="resultsGrid" class="results-grid" aria-label="API results"></section>
+    </main>
+
+    <footer class="page-footer">
+        <p>Data fetched dynamically from JSONPlaceholder API using <code>fetch()</code></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
